@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            width: 400px;
+            height: 600px;
+            display: inline-block;
+            text-align: center;
+            margin: 10px 20px;
+            padding-bottom: 10px;
+            font-weight: 300;
+            box-shadow: 2px 2px 5px rgb(14, 14, 14);
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-color: rgb(251, 248, 245);
+          border-bottom-left-radius: 10px;
+            border-bottom-right-radius: 10px;
+            border-top-left-radius: 10px;
+            border-top-right-radius: 10px;
+            border-color: blue;
+            
+        }
+button {
+  all: unset;
+}
+
+.button {
+  position: relative;
+  display: inline-flex;
+  height: 3.5rem;
+  align-items: center;
+  border-radius: 9999px;
+  padding-left: 2rem;
+  padding-right: 2rem;
+  font-family: Segoe UI;
+  font-size: 1.2rem;
+  font-weight: 640;
+  color: #fafaf6;
+  letter-spacing: -0.06em;
+}
+
+.button-item {
+  background-color: transparent;
+  color: #1d1d1f;
+}
+
+.button-item .button-bg {
+  border-color: rgba(255, 208, 116);
+  background-color: rgba(255, 208, 116);
+}
+
+.button-inner,
+.button-inner-hover,
+.button-inner-static {
+  pointer-events: none;
+  display: block;
+}
+
+.button-inner {
+  position: relative;
+}
+
+.button-inner-hover {
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  transform: translateY(70%);
+}
+
+.button-bg {
+  overflow: hidden;
+  border-radius: 2rem;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  transform: scale(1);
+  transition: transform 1.8s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+.button-bg,
+.button-bg-layer,
+.button-bg-layers {
+  display: block;
+}
+
+.button-bg-layers {
+  position: absolute;
+  left: 50%;
+  transform: translate(-50%);
+  top: -60%;
+  aspect-ratio: 1 / 1;
+  width: max(200%, 10rem);
+}
+
+.button-bg-layer {
+  border-radius: 9999px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  transform: scale(0);
+}
+
+.button-bg-layer.-purple {
+  background-color: rgba(163, 116, 255);
+}
+
+.button-bg-layer.-turquoise {
+  background-color: rgba(23, 241, 209);
+}
+
+.button-bg-layer.-yellow {
+  --tw-bg-opacity: 1;
+  background-color: rgba(255, 208, 116, var(--tw-bg-opacity));
+}
+
+.button:hover .button-inner-static {
+  opacity: 0;
+  transform: translateY(-70%);
+  transition:
+    transform 1.4s cubic-bezier(0.19, 1, 0.22, 1),
+    opacity 0.3s linear;
+}
+
+.button:hover .button-inner-hover {
+  opacity: 1;
+  transform: translateY(0);
+  transition:
+    transform 1.4s cubic-bezier(0.19, 1, 0.22, 1),
+    opacity 1.4s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+.button:hover .button-bg-layer {
+  transition:
+    transform 1.3s cubic-bezier(0.19, 1, 0.22, 1),
+    opacity 0.3s linear;
+}
+
+.button:hover .button-bg-layer-1 {
+  transform: scale(1);
+}
+
+.button:hover .button-bg-layer-2 {
+  transition-delay: 0.1s;
+  transform: scale(1);
+}
+
+.button:hover .button-bg-layer-3 {
+  transition-delay: 0.2s;
+  transform: scale(1);
+}
+    
+       
+       input{
+        width: 70%;
+        height: 4%;
+       }
+
+    
+    </style>
+</head>
+<body>
+    <h2 style="color:rgb(24, 100, 239) ;text-align: center;">Register</h2>
+<form action="" method="">
+    <div>
+        <label for="nameField">Business name</label><br>
+      <input type="text" name="nameField" id="nameField">
+      <br>
+      <label for="nameFeild">First name</label><br>
+      <input type="nameFeild" name="nameFeild" id="nameFeild">
+      <br>
+      
+      <label for="nameFeild">Last name</label><br>
+      <input type="nameFeild" name="nameFeild" id="nameFeild">
+      <br>
+      <label for="email">E-mail Address </label><br>
+      <input type="email" name="emailField" id="emailField">
+      <br>
+      <label for="password">Password</label><br>
+      <input type="password" name>  
+      <br>
+      <label for="password">Confirm Password</label><br>
+      <input type="password" name>  
+      <br><br>
+      <p style="font-weight: bold;">Upload business certificate</p>
+      <button style="background-color: rgb(24, 100, 239);width: 50%;">Upload</button>
+
+      <p style="color: rgb(24, 100, 239);">Show pricy policy</p>
+      <input type="checkbox" name="privacy" id="privacy"><br>
+      <label for="privacy">Please confirm that you agree to our privacy policy</label><br>
+     <br>
+      <button style="width: 45%;background-color: rgb(24, 100, 239);">Register</button>
+    </form>
+</div>
+    
+</body>
+</html>
